@@ -1,0 +1,19 @@
+{
+  "project_root": ".",
+  "target": "price_usd",
+  "currency": "USD",
+  "random_seed": 42,
+  "train_rows": 1779,
+  "validation_rows": 315,
+  "test_rows": 524,
+  "best_alpha": 50.0,
+  "validation_mae_by_alpha": {
+    "1.0": 152418.75365218014,
+    "10.0": 151215.9788499215,
+    "50.0": 147780.39500340878
+  },
+  "best_multimodal_epoch": 5,
+  "device": "cpu",
+  "image_feature": "RGB pixels resized to 16x16",
+  "image_rows": 2607
+}
